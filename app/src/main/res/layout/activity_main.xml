@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#263238"
+            android:padding="12dp"
+            android:text="Initialisation…"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <!-- Connexion -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnVisible"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="#1E88E5"
+                android:text="Rendre visible"
+                android:textColor="#FFFFFF" />
+            <Button
+                android:id="@+id/btnConnect"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="#43A047"
+                android:text="Connecter à la TV"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Power / Home / Retour / Menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+            <Button android:id="@+id/kPower" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#C62828" android:text="⏻" android:textColor="#FFFFFF" android:textSize="22sp" />
+            <Button android:id="@+id/kHome" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="⌂" android:textColor="#FFFFFF" android:textSize="24sp" />
+            <Button android:id="@+id/kBack" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="↩" android:textColor="#FFFFFF" android:textSize="24sp" />
+            <Button android:id="@+id/kMenu" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="☰" android:textColor="#FFFFFF" android:textSize="22sp" />
+        </LinearLayout>
+
+        <!-- Croix directionnelle -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <Button android:id="@+id/kUp" android:layout_width="96dp" android:layout_height="80dp"
+                android:backgroundTint="#455A64" android:text="▲" android:textColor="#FFFFFF" android:textSize="26sp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:id="@+id/kLeft" android:layout_width="96dp" android:layout_height="96dp"
+                    android:backgroundTint="#455A64" android:text="◀" android:textColor="#FFFFFF" android:textSize="26sp" />
+                <Button android:id="@+id/kOk" android:layout_width="96dp" android:layout_height="96dp"
+                    android:backgroundTint="#1E88E5" android:text="OK" android:textColor="#FFFFFF" android:textSize="22sp" />
+                <Button android:id="@+id/kRight" android:layout_width="96dp" android:layout_height="96dp"
+                    android:backgroundTint="#455A64" android:text="▶" android:textColor="#FFFFFF" android:textSize="26sp" />
+            </LinearLayout>
+
+            <Button android:id="@+id/kDown" android:layout_width="96dp" android:layout_height="80dp"
+                android:backgroundTint="#455A64" android:text="▼" android:textColor="#FFFFFF" android:textSize="26sp" />
+        </LinearLayout>
+
+        <!-- Volume -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+            <Button android:id="@+id/kVolDown" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="🔉 −" android:textColor="#FFFFFF" android:textSize="20sp" />
+            <Button android:id="@+id/kMute" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="🔇" android:textColor="#FFFFFF" android:textSize="20sp" />
+            <Button android:id="@+id/kVolUp" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="🔊 +" android:textColor="#FFFFFF" android:textSize="20sp" />
+        </LinearLayout>
+
+        <!-- Médias -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/kPrev" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="⏮" android:textColor="#FFFFFF" android:textSize="20sp" />
+            <Button android:id="@+id/kPlay" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="⏯" android:textColor="#FFFFFF" android:textSize="20sp" />
+            <Button android:id="@+id/kNext" android:layout_width="0dp" android:layout_height="64dp" android:layout_weight="1"
+                android:backgroundTint="#37474F" android:text="⏭" android:textColor="#FFFFFF" android:textSize="20sp" />
+        </LinearLayout>
+
+        <!-- Clavier texte -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Taper du texte sur la TV (recherche YouTube…) :"
+            android:textColor="#B0BEC5" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <EditText
+                android:id="@+id/textInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="texte…"
+                android:inputType="text"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#78909C" />
+            <Button
+                android:id="@+id/btnSendText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#1E88E5"
+                android:text="Envoyer"
+                android:textColor="#FFFFFF" />
+            <Button
+                android:id="@+id/kBackspace"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#37474F"
+                android:text="⌫"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
